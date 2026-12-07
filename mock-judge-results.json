@@ -1,0 +1,80 @@
+{
+  "results": {
+    "AvB": {
+      "order": "A as A, B as B",
+      "raw": "Let's evaluate Entry A and Entry B against the criteria.\n\n1. **Promotes Indonesia:** Both entries clearly promote Indonesia.\n2. **Concrete sensory details:** Both entries excel here. Entry A gives us barefoot on black sand, salt on lips, and warm sate. Entry B gives us 4 a.m. on Mount Bromo, gold sun spilling across a sea of sand, and a smoking crater.\n3. **Leaving the reader wanting to book a ticket:** Both create a strong sense of place and longing. \n4. **Efficiency and weight of words:** \n   - Entry A packs a lot of sensory experiences into one flowing sentence, though the ending (\"then try to remember why you ever planned to go home\") is a slightly well-worn travel trope.\n   - Entry B anchors its vivid moment in a specific time and place (4 a.m. on Mount Bromo) and ties the visual payoff directly to Indonesia's defining geography (17,000 islands), which feels deeply specific to the destination.\n5. **Freshness:** Entry B's reference to the 17,000 islands paired with the scale of Mount Bromo sounds less like a generic beach resort ad and more like the genuine realization of a traveler experiencing Indonesia's vastness for the first time.\n\nEntry B wins because its concrete image (standing on a smoking volcano at dawn) is instantly iconic to Indonesia, and its closing thought frames the country's scale not as a statistic, but as an irresistible invitation to return before you've even left.\n\n**Verdict:** B  \n**Margin:** 2 (clear edge)"
+    },
+    "AvC": {
+      "order": "C as A, A as B",
+      "raw": "**Reasoning:** "
+    },
+    "AvD": {
+      "order": "A as A, D as B",
+      "raw": "To choose the winning entry, let's evaluate them against the criteria in order:\n\n1. **Both promote Indonesia:** Both entries clearly promote Indonesia. \n2. **Concrete sensory details:** Entry A gives us standing barefoot on a black-sand beach, the sun dropping, salt on the lips, and warm sate in hand. Entry B gives us eating slow-simmered rendang in a Padang warung and swimming with manta rays off Komodo. Both do exceptionally well here, though Entry B packs a wider geographical and cultural punch (Sumatran cuisine plus East Nusa Tenggara marine life).\n3. **Desire to book now & closeness:** Entry B\u2019s juxtaposition of eating rendang and swimming with manta rays makes the diverse archipelago feel intensely alive and worth the trip. However, Entry A\u2019s sensory focus (\"salt on your lips and warm sate in your hands\") makes the immediate moment feel incredibly intimate and close.\n4. **Efficiency and word weight:** Entry A's ending (\"then try to remember why you ever planned to go home\") is a classic, slightly clich\u00e9 travel trope. Entry B\u2019s framing\u2014moving from a local warung to open waters, followed by the punchy \"Indonesia fits a lifetime into one afternoon\"\u2014says a massive amount about the country's scale and variety in very few words without wasted filler.\n5. **Freshness:** While both are well-written, Entry A relies on a very standard Bali sunset-and-beach trope. Entry B brings in specific local color (*rendang*, *Padang warung*, *Komodo manta rays*) that feels less like a generic brochure and more like an authentic, distinctively Indonesian journey.\n\n**Verdict:** B\n**Margin:** 3 (Clear winner)"
+    },
+    "AvE": {
+      "order": "E as A, A as B",
+      "raw": "ent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+    },
+    "AvF": {
+      "order": "A as A, F as B",
+      "raw": "Both entries are strong, vivid, and follow the rules well, but Entry B stands out for a few reasons when weighed against the criteria.\n\nEntry A offers a very sensory experience (barefoot, black-sand beach, salt on lips, warm sate), but Bali is already one of the most heavily touristed and familiar destinations in the world, which slightly weakens the feeling of discovering somewhere new. \n\nEntry B takes the reader to Raja Ampat, a location that genuinely feels remote and adventurous (\"the last place on earth that still feels undiscovered\"). It gives the reader a concrete, highly visual action (paddle a wooden boat at first light) and a striking image (water like glass, reef glowing below). It makes the long flight feel entirely worth it for someone seeking a once-in-a-lifetime escape.\n\n**Verdict:** B\n**Margin:** 2 (clear edge)"
+    },
+    "BvC": {
+      "order": "C as A, B as B",
+      "raw": "**Reason:**\nBoth entries are strong, evocative, and avoid generic ad-speak by grounding the reader in a specific, sensory moment at dawn on a famous Indonesian landmark. \n\nHowever, Entry B edges ahead on criterion #3 and #5. While Entry A offers a majestic scene at Borobudur, it relies on a slightly more familiar travel-writing cadence (\"the morning you\u2019ll measure every other morning against\"). Entry B drops the reader directly into the cold (\"At 4 a.m.\"), paints a vivid picture (\"sun spills gold across a sea of sand below a smoking crater\"), and cleverly ties that specific sensory experience into a brilliant closer that speaks directly to the first-time traveler's dilemma: realizing the sheer scale of the archipelago makes a return trip inevitable, turning a vague desire into an immediate urge to book. \n\n**Verdict:** Entry B  \n**Margin:** 2 (clear edge)"
+    },
+    "BvD": {
+      "order": "B as A, D as B",
+      "raw": "**Reason:**\nBoth entries are strong, but Entry A creates a vastly more singular, vivid, and cinematic moment. It grounds the reader at a specific place and time (4 a.m. on Mount Bromo) with concrete sensory details (sun spilling gold, sea of sand, smoking crater). While Entry B packs in two distinct experiences (rendang and manta rays), it stretches credibility by claiming they happen in \"one afternoon\" and relies slightly more on a standard travel-ad cadence at the end. Entry A captures the vastness and addictive nature of Indonesia through a single, breathtaking snapshot that makes a first-time reader want to book a ticket immediately.\n\n**Verdict:** Entry A\n\n**Margin:** 3 (Clear winner)"
+    },
+    "BvE": {
+      "order": "E as A, B as B",
+      "raw": "**Reason:** \n\nEntry A and Entry B are both exceptionally strong, vividly painting a concrete picture of an Indonesian morning in the highlands. Both easily pass criteria 1 and 2. \n\nHowever, looking at criteria 3 and 4, Entry B pulls ahead with its precision. \"At 4 a.m. on Mount Bromo\" anchors the reader in a specific, breathtaking moment of sensory reality (the sun spilling gold across a sea of sand). While Entry A is also wonderful, the concluding phrase of Entry B (\"why 17,000 islands were never going to be enough for one trip\") directly targets the booking decision with an evocative truth about Indonesia's scale and allure, making the long-haul flight feel entirely justified. \n\n**Verdict:** B\n**Margin:** 2 (by a small but clear margin)"
+    },
+    "BvF": {
+      "order": "B as A, F as B",
+      "raw": "**Reason:**\nBoth entries are strong, vivid, and avoid generic travel clich\u00e9s. However, Entry A edges out Entry B on criterion 2 (concrete sensory details) and criterion 3 (making the trip feel close and urgent). \n\nEntry A places the reader directly in a specific, heart-stopping moment\u20144 a.m. on Mount Bromo, watching the sun spill gold over a sea of sand and a smoking crater. It uses the human experience of time (\"in that one minute\") to ground the sheer scale of the destination, perfectly connecting the specific moment to the broader wonder of the archipelago. Entry B uses a slightly well-worn travel trope (\"feels undiscovered\") in its second half, whereas Entry A lands its emotional punch with grounded originality.\n\n**Verdict:** A\n**Margin:** 2 (by a small margin)"
+    },
+    "CvD": {
+      "order": "D as A, C as B",
+      "raw": "arent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 429: Too Many Requests\n"
+    },
+    "CvE": {
+      "order": "C as A, E as B",
+      "raw": "Both entries are strong, evocative lines that avoid generic tourism clich\u00e9s and offer concrete imagery. However, we must evaluate them step by step against the criteria.\n\n**Criterion 1 (About Indonesia):** Both entries focus squarely on Indonesia (Borobudur and *kopi tubruk*). \n**Criterion 2 (Concrete sensory details):** Entry A gives us mist lifting off an ancient temple and the jungle waking. Entry B gives us a turquoise crater lake and sweet *kopi tubruk*. Both succeed here, though Entry B\u2019s *kopi tubruk* adds a specific taste of local culture.\n**Criterion 3 (Proximity and urgency to book):** Entry A frames the experience as a standard of beauty (\"the morning you\u2019ll measure every other morning against\"), which is poetic but slightly abstract. Entry B sets up an active sequence of events (climb, drink, slow down, speed up your heart) that makes the physical journey feel immediate and transformative, pulling the reader directly into the experience.\n**Criterion 4 (Word economy):** Entry A is 30 words and runs close to the 280-character limit with some flowing prose. Entry B is 36 words, packing a lot of action and contrast into its length. \n**Criterion 5 (Fresh, authentic voice):** Entry A leans slightly into a familiar travel-ad cadence (\"Watch dawn break...\"). Entry B feels more grounded in an actual traveler's itinerary\u2014pairing the rugged climb to a turquoise crater with the quiet, sensory grounding of village coffee. \n\nEntry B edges ahead by offering a more active, contrasting sequence of sights and tastes that makes the trip feel dynamic and deeply lived-in.\n\n**Verdict:** B  \n**Margin:** 2 (by a small-to-moderate margin)"
+    },
+    "CvF": {
+      "order": "F as A, C as B",
+      "raw": "**Reason:** \n\nBoth entries are exceptionally strong, using vivid imagery and specific sensory details rather than generic adjectives. They both transport the reader immediately to a concrete place (Raja Ampat vs. Borobudur) at dawn. \n\nHowever, Entry B edges ahead on criteria 3 and 5. Entry A relies slightly on a common travel trope (\"the last place on earth that still feels undiscovered\"), which is factually debatable and has been used by many ads. Entry B, on the other hand, grounds the experience in a profoundly human and poetic takeaway: *\"the morning you\u2019ll measure every other morning against.\"* This makes the destination feel deeply emotional, attainable, and unforgettable to a first-time traveler, compelling them to book a ticket immediately to find that exact feeling.\n\n**Verdict:** B  \n**Margin:** 2 (clear win)"
+    },
+    "DvE": {
+      "order": "D as A, E as B",
+      "raw": "arent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 429: Too Many Requests\n"
+    },
+    "DvF": {
+      "order": "F as A, D as B",
+      "raw": "arent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 429: Too Many Requests\n"
+    },
+    "EvF": {
+      "order": "E as A, F as B",
+      "raw": "Both entries are strong, vivid, and avoid generic travel-ad clich\u00e9s by offering concrete, sensory experiences. \n\nLet's evaluate them against the criteria:\n1. **Plainly about Indonesia:** Both mention Indonesia and highlight specific regional elements (mountain village/kopi tubruk vs. Raja Ampat/reef).\n2. **Concrete things to see, taste, hear, or stand in:** \n   - Entry A gives us: climbing through clouds, a crater lake the color of turquoise glass, drinking sweet kopi tubruk in a mountain village.\n   - Entry B gives us: paddling a wooden boat at first light, water turning to glass, a glowing reef below.\n   Both do exceptionally well here, combining visual, taste, and action elements.\n3. **Leaves the reader wanting to book a ticket / makes it feel close and possible:** Entry A balances the active thrill of climbing a volcano with the deeply enticing sensory reward of resting over a local coffee where \"nobody hurries,\" directly contrasting a frantic modern life with the pull of the destination. Entry B leans heavily into the \"last undiscovered place\" trope, which is a bit of a standard travel marketing line.\n4. **Says the most in few words:** Entry A packs a journey, a taste, a cultural observation, and an emotional payoff into a tightly paced rhythm. \n\nEntry A edges out Entry B because it pairs a stunning visual and a unique taste (sweet kopi tubruk) with a psychological promise that speaks directly to a tired traveler's desire to escape, making the emotional pull to book a ticket just a bit stronger.\n\n**Verdict:** A  \n**Margin:** 2 (by a comfortable edge)"
+    }
+  },
+  "wins": {
+    "A": 0,
+    "B": 5,
+    "C": 1,
+    "D": 1,
+    "E": 2,
+    "F": 1
+  },
+  "margins": {
+    "A": 0,
+    "B": 11,
+    "C": 2,
+    "D": 3,
+    "E": 4,
+    "F": 2
+  }
+}
